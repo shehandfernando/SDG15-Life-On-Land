@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content page student 3</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+    }
+    
+
+    
+
+    .contents-nav {
+      width: 200px;
+      background-color: #58ac5c;
+      padding: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .contents-nav h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #000000;
+    }
+
+    .contents-nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contents-nav ul li {
+      margin-bottom: 10px;
+    }
+
+    .contents-nav ul li a {
+      text-decoration: none;
+      color: #000000;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .contents-nav ul li a:hover {
+      color: #1a472a;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px;
+      width: 100%;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      margin: 15px auto;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+     h1 {
+    text-align: center;
+    color: #000000;
+    }
+
+    
+    .top {
+        position: fixed;
+        bottom: 5%;
+        right: 5%;
+    }
+
+    .top a {
+        padding: 10px 20px;
+        background-color: #58ac5c; /* match contents-nav green */
+        color: white;
+        text-decoration: none;
+        border-radius: 25px;
+        font-size: 13px;
+        font-weight: bold;
+        border: none;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .top a:hover {
+        background-color: #1a472a;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        transform: translateY(-2px);
+    }
+    
+    
+    h2, h3 {
+      color: #000000;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+
+      .contents-wrapper {
+        flex-direction: column;
+      }
+
+      .contents-nav {
+        width: 100%;
+        height: auto;
+        position: static;
+        box-shadow: none;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      img {
+        max-width: 100%;
+      }
+
+      .content_layer{
+        background-color: rgba(0, 0, 0, 0.5);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img">
+      <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+  <div style="display: flex;">
+    <nav class="contents-nav">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#introduction">1. Introduction</a></li>
+        <li><a href="#causes">2. Causes</a></li>
+        <li><a href="#impacts">3. Impacts & Solutions</a></li>
+        <li><a href="#conclusion">4. Conclusion</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <div class="content_layer">
+      <section id="introduction">
+        <h1>Deforestation and Forest Degradation</h1>
+        <br>
+        <h2>1.🌳 Introduction: The Importance of Forests</h2>
+        <img src="Images/content_image_1.jpeg" alt="Introduction Image">
+          <p>Forests are among the most vital ecosystems on Earth, covering nearly one-third of the planet’s land surface. These rich and diverse landscapes are home to over 80% of all terrestrial species, including countless plants, animals, insects, and microorganisms. From the towering rainforests of the Amazon to the dense woodlands of Africa and Asia, forests serve as sanctuaries for biodiversity and play a central role in maintaining the planet’s ecological balance. </p>
+          <p>Forests act as the planet’s natural lungs, absorbing vast amounts of carbon dioxide (CO₂)—the leading greenhouse gas contributing to climate change. Through the process of photosynthesis, trees capture CO₂ and release oxygen, helping to stabilize global temperatures and reduce the impacts of global warming. Additionally, forests influence local and global weather patterns, maintain soil quality, and regulate the water cycle by capturing and releasing moisture through transpiration.</p>
+          <p>Beyond their environmental benefits, forests are also deeply intertwined with human well-being. They provide food, medicine, shelter, fuel, and livelihoods for over 1.6 billion people worldwide, many of whom belong to indigenous communities that have sustainably managed forest resources for generations. Forests also offer opportunities for recreation, cultural practices, and spiritual value in diverse societies across the globe.</p>
+          <br>
+          
+          <strong>Recognizing the vital role of forests, the United Nations Sustainable Development Goal (SDG) 15: Life on Land calls for urgent global action to:</strong>
+          <br>
+          <ul>
+            <li>	Sustainably manage forests</li>
+            <li>	Halt deforestation</li>
+            <li>	Restore degraded lands</li>
+            <li>	Protect biodiversity</li>
+            </ul>
+
+          <p>despite increasing awareness and international commitments, deforestation and forest degradation continue at alarming rates. These threats not only endanger wildlife and ecosystems but also undermine the well-being of millions of people and hinder efforts to combat climate change. Addressing these challenges is essential for creating a sustainable future for both people and the planet.</p>
+                </section>
+
+      <section id="causes">
+  <h2>2. Causes of Deforestation and Forest Degradation</h2>
+  <img src="Images/content_image_2.png" alt="Causes Image">
+
+  <h3>2.1 🌾 Agricultural Expansion</h3>
+  <p>
+    Agricultural activities are the leading cause of deforestation worldwide, especially in tropical regions such as the Amazon, Southeast Asia, and Central Africa. 
+    Forests are often cleared using slash-and-burn techniques or heavy machinery to create space for large-scale farming operations.
+    This includes <strong>cattle ranching</strong>, which is responsible for a significant portion of deforestation in Latin America, as well as the cultivation of commodities like <strong>palm oil, soybeans, and rubber</strong>.
+    These practices not only remove tree cover but also lead to habitat destruction, soil degradation, and increased greenhouse gas emissions.
+  </p>
+
+  <h3>2.2 🪵 Logging and Timber Extraction</h3>
+  <p>
+    Logging, both legal and illegal, is a major driver of forest degradation. Trees are cut down for valuable hardwoods like <strong>mahogany, teak, and rosewood</strong>, which are in high demand for furniture, construction, and paper products.
+    Even <strong>selective logging</strong>—where only certain trees are removed—can cause severe environmental harm by fragmenting habitats, increasing soil erosion, and opening forests to further exploitation.
+    Illegal logging, in particular, undermines conservation efforts and often involves corruption and exploitation of vulnerable communities.
+  </p>
+
+  <h3>2.3 🏗️ Infrastructure Development and Mining</h3>
+  <p>
+    Expanding human populations drive the demand for new roads, cities, and industries. <strong>Infrastructure development</strong>, such as road construction and urban expansion, frequently leads to the clearing of forests.
+    In addition, activities like <strong>mining for minerals, oil, and gas</strong> not only destroy vast tracts of forest land but also contaminate soil and water systems with toxic waste.
+    The creation of roads through previously untouched forests also opens the door to further deforestation by enabling agriculture, illegal logging, and settlement expansion.
+  </p>
+
+</section>
+
+      <section id="impacts">
+        <h2>3. Impacts and Solutions</h2>
+        <img src="Images/content_image_3.png" alt="Impacts Image">
+        <p>     </p>
+        <h3>Deforestation has far-reaching consequences that affect both the environment and human societies in profound ways:</h3>
+        <h3>3.1 Global Impacts</h3>
+
+        <h4>🌡️ Climate Change Acceleration</h4>
+        <ul>
+          <li> play a vital role in absorbing carbon dioxide (CO₂), one of the major greenhouse gases responsible for global warming. 
+          When forests are cut down or burned, large amounts of CO₂ are released into the atmosphere, accelerating climate change and 
+          increasing extreme weather events such as droughts, floods, and hurricanes.</li></ul>l 
+
+        <h4>🐾 Biodiversity Loss</h4>
+        
+        <ul>
+          <li>orests are home to more than <strong>80% of the world's terrestrial species</strong>. Deforestation destroys the habitats of countless plants and animals, 
+          pushing many toward extinction. This loss of biodiversity disrupts ecosystems, food chains, and pollination processes.</li>
+          </ul>
+
+        <h4>🌱 Soil Erosion and Land Degradation</h4>
+        
+        <ul>
+         <li>Without trees to hold soil in place, rain washes away topsoil, leading to <strong>soil erosion</strong> and land degradation. 
+          This reduces land fertility, disrupts agriculture, and can result in desertification.</li>
+        </ul>
+
+        <h4>💧 Water Cycle Disruption</h4>
+        
+        <ul>
+        <li>  Forests regulate the water cycle by absorbing and releasing moisture through <strong>transpiration</strong>. 
+          Deforestation reduces rainfall, dries up rivers and lakes, and increases the risk of both droughts and floods.</li>
+        </ul>
+
+        <h4>👥 Impact on Indigenous Communities</h4>
+        
+        <ul>
+         <li> Indigenous communities depend on forests for their food, shelter, medicine, and cultural identity. 
+          Deforestation displaces these communities, threatens their survival, and leads to the loss of traditional knowledge and sustainable practices.</li>
+        </ul>
+
+      </section>
+
+      <section>
+        <h3>3.2 Global Solutions and Efforts</h3>
+        <ul>
+          <li><strong>Reforestation and Afforestation</strong></li>
+        </ul>
+          <p>Reforestation involves planting trees in areas where forests have been cut down or degraded, helping to restore ecosystems, absorb carbon dioxide, and support biodiversity.
+          Afforestation refers to planting trees in areas where there were no previous forests, creating new forested lands that contribute to environmental balance and combat desertification.</p>
+         <ul>
+          <li><strong>Sustainable Forest Management</strong></li>
+        </ul>
+          <p>This approach ensures forests are used in a way that meets current needs without compromising their availability for future generations. It involves careful planning, reduced-impact logging, protecting wildlife habitats, and balancing conservation with economic development.</p>
+         <ul>
+          <li><strong>Legal Frameworks and International Agreements</strong></li>
+        </ul>
+          <p>Global efforts like the REDD+ program (Reducing Emissions from Deforestation and Forest Degradation) and the Paris Agreement encourage countries to preserve forests while promoting sustainable development. These agreements provide financial and technical support to nations committed to reducing deforestation.</p>
+          <ul>
+          <li><strong>Community-led Conservation</strong></li>
+          </ul>
+          <p>Indigenous peoples and local communities are often the best stewards of forests. Empowering them through land rights, education, and sustainable livelihood opportunities ensures forests are protected while respecting traditional knowledge and cultural heritage.</p>
+        
+      </section>
+
+      <section id="conclusion">
+
+        <h2>4. Conclusion</h2>
+        <img src="Images/content_image_4.png" alt="Conclusion Image">
+        <p style="margin-top: 15px;">
+               Forests are essential to life on Earth. They support biodiversity, stabilize the climate, regulate water systems, and provide food, shelter, and livelihoods for millions of people. Yet, deforestation and forest degradation continue to threaten these vital ecosystems.The consequences—climate change, biodiversity loss, soil erosion, and the displacement of indigenous communities—are severe and far-reaching. Protecting forests is not just an environmental issue but a global priority for human wellbeing and planetary health.
+               Achieving the <strong>United Nations Sustainable Development Goal 15: Life on Land</strong> requires immediate action. Solutions such as reforestation, sustainable forest management, legal protection, and community-led conservation must be embraced at every level—from local communities to international governments.
+               By working together and valuing the forests that sustain us, we can create a more sustainable, resilient future for both people and nature.
+            </p>
+          </section>
+      
+            <p class="top"><a href="#top">Go top</a></p>
+        </div>
+    </main>
+  </div>
+
+     <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/Logo.jpeg" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

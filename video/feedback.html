@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        form fieldset {
+            border: none;
+            padding: 0;
+        }
+
+        legend {
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .sub-topic {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .input-group, .question-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .input-group input,
+        .input-group textarea,
+        .input-group select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            transition: border-color 0.3s ease;
+        }
+
+        .input-group input:focus,
+        .input-group textarea:focus,
+        .input-group select:focus {
+            border-color: #4CAF50;
+        }
+
+        .char-counter {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .toggle-group input[type="radio"] {
+            display: none;
+        }
+
+        .toggle-group label {
+            display: inline-block;
+            padding: 8px 15px;
+            border: 1px solid #ccc;
+            border-radius: 20px;
+            margin-right: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .toggle-group input[type="radio"]:checked + label {
+            background-color: #4CAF50;
+            color: white;
+            border-color: #4CAF50;
+        }
+
+        .rating-group {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .rating-group .star {
+            font-size: 2rem;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .rating-group .star:hover {
+            transform: scale(1.2);
+            color: gold;
+        }
+
+        .button-group {
+            text-align: center;
+        }
+
+        .button-group button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .button-group button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #2e7d32;
+            color: white;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        input[type="file"] {
+            padding: 5px;
+        }
+
+        input:invalid, textarea:invalid {
+            border-color: red;
+        }
+
+        small.char-counter {
+            display: block;
+            text-align: right;
+            font-size: 0.75rem;
+            color: #666;
+        }
+
+        .question-group label {
+            margin-right: 10px;
+        }
+
+        select[multiple] {
+            height: auto;
+            min-height: 80px;
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .navbar .menu {
+                margin-top: 10px;
+            }
+
+            main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img">
+      <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+    <main>
+        <form action="mailto:achiramedagedara0@gmail.com" method="post" enctype="text/plain" novalidate id="feedbackform">
+            <fieldset>
+                <legend>Feedback Form</legend>
+                <p class="sub-topic">Your feedback really helps us.</p>
+
+                <div class="input-group">
+                    <label for="Full-Name">Full Name:</label>
+                    <input type="text" name="Full-Name" id="Full-Name" required maxlength="50" title="Please enter your full name">
+                    <small class="char-counter" id="name-counter">only 50 characters</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="Email-Address">Email Address:</label>
+                    <input type="email" name="Email-Address" id="Email-Address" required title="Please enter a valid email">
+                </div>
+
+                <div class="input-group">
+                    <label for="Telephone-number">Telephone Number:</label>
+                    <input type="tel" name="Telephone-number" id="Telephone-number" pattern="[0-9]{10}" required title="Please enter a 10-digit phone number">
+                </div>
+
+                <div class="input-group">
+                    <label for="Address">Address:</label>
+                    <textarea id="Address" name="Address" rows="3" maxlength="100"></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="Comment">Comments:</label>
+                    <textarea id="Comment" name="Comment" rows="4" maxlength="200"></textarea>
+                    <small class="char-counter" id="comment-counter">only 200 characters</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="Service">Which service did you use?</label>
+                    <select id="Service" name="Service">
+                        <option value="Volunteer">Volunteer</option>
+                        <option value="Donation">Donation</option>
+                        <option value="Support">Support</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="Interest">What are you interested in? (Multiple)</label>
+                    <select id="Interest" name="Interest" multiple>
+                        <option value="Wildlife">Wildlife Conservation</option>
+                        <option value="Reforestation">Reforestation</option>
+                        <option value="Education">Education</option>
+                        <option value="Events">Community Events</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="Preferred-contact">Preferred Contact Method:</label>
+                    <input list="contact-methods" id="Preferred-contact" name="Preferred-contact">
+                    <datalist id="contact-methods">
+                        <option value="Email">
+                        <option value="Phone">
+                        <option value="Post">
+                    </datalist>
+                </div>
+
+                <div class="question-group">
+                    <p>Would you like to receive updates?</p>
+                    <input type="checkbox" id="updates1" name="updates" value="Yes">
+                    <label for="updates1">Yes</label>
+                    <input type="checkbox" id="updates2" name="updates" value="No">
+                    <label for="updates2">No</label>
+                </div>
+
+                <div class="question-group">
+                    <p>How did you hear about us?</p>
+                    <input type="radio" name="referral" id="social" value="Social Media">
+                    <label for="social">Social Media</label>
+                    <input type="radio" name="referral" id="friend" value="Friend">
+                    <label for="friend">Friend</label>
+                    <input type="radio" name="referral" id="search" value="Search Engine">
+                    <label for="search">Search Engine</label>
+                </div>
+
+                <div class="input-group">
+                    <label for="visit-date">Website Visit Date:</label>
+                    <input type="date" id="visit-date" name="visit-date">
+                </div>
+
+                <div class="input-group">
+                    <label for="attachment">Upload Attachment (optional):</label>
+                    <input type="file" id="attachment" name="attachment" accept="image/*,application/pdf">
+                </div>
+
+                <div class="rating-group">
+                    <p>Rate Your Experience:</p>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                    <span class="star">⭐</span>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" id="submitBtn">Submit Feedback</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+
+   
+
+ <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/Logo.jpeg" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

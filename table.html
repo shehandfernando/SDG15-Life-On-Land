@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life on Land - SDG 15</title>
+     <!-- Global styles for navbar, footer, etc. -->
+      <link rel="stylesheet" href="styles.css">
+      <!-- Page-specific styles -->
+       <link rel="stylesheet" href="table.css">
+</head>
+
+<!-- Navigstion -->
+<body>
+    <header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img" style="height: 40px;">
+            <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+</header>
+
+<div class="intro-box">
+   <p><strong>TERRESTRIAL ECOSYSTEMS ARE VITAL FOR ALL LIFE, PROVIDING ESSENTIAL RESOURCES AND REGULATING OUR CLIMATE.</strong></p>
+    <p><strong>Here's an overview of the status and threats to key land environments:</strong></p>
+</div>
+
+    <section class="intro">
+        <div class="sub_box">    
+            <div class="div_box">
+                <h2>Key Land Facts</h2>
+                <ul>
+                    <li><strong>Forest Cover:</strong> Covers 31% of land, supports 80% of terrestrial biodiversity.</li>
+                    <li><strong>Degraded Land:</strong> 25% of land is degraded, impacting food and livelihoods.</li>
+                    <li><strong>Species Extinction:</strong> 1 million species at risk due to human activity.</li>
+                </ul>
+            </div>
+
+            <div class="div_box">
+                <h2>Major Threats</h2>
+                <ul>
+                    <li><strong>Deforestation:</strong> Driven by agriculture, logging, and development.</li>
+                    <li><strong>Land Degradation:</strong> Caused by overgrazing, poor farming, climate change.</li>
+                    <li><strong>Poaching:</strong> Illegal hunting & wildlife trade endanger many species.</li>
+                </ul>
+            </div>
+
+            <div class="div_box">
+                <h2>Recent Developments</h2>
+                <ul>
+                    <li><strong>UN Restoration Decade:</strong> 2021–2030 focused on reversing ecosystem loss.</li>
+                    <li><strong>Global Target:</strong> Protect 30% of land/sea by 2030.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+ <!-- Table about ecosystems -->
+    <section class="table-container">
+        <h2>🌍 Terrestrial Ecosystem Status</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Terrestrial Ecosystem</th>
+                    <th rowspan="2">Protected Area (%)</th>
+                    <th colspan="2">Key Indicators</th>
+                    <th rowspan="2">Major Threats</th>
+                </tr>
+                <tr>
+                    <th>Annual Habitat Loss</th>
+                    <th>Biodiversity Impact</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr onclick="showModal('tropical')">
+                    <td>Tropical Rainforests</td>
+                    <td>15%</td>
+                    <td class="critical">5.0 - 7.0 M ha</td>
+                    <td>High endemic species risk</td>
+                    <td>Agriculture, logging, mining</td>
+                </tr>
+                <tr onclick="showModal('temperate')">
+                    <td>Temperate Forests</td>
+                    <td>25%</td>
+                    <td class="moderate">0.5 - 1.0 M ha</td>
+                    <td>Old-growth forest loss</td>
+                    <td>Urbanization, pests, logging</td>
+                </tr>
+                <tr onclick="showModal('grasslands')">
+                    <td>Grasslands & Savannas</td>
+                    <td>12%</td>
+                    <td class="high">2.0 - 3.0 M ha</td>
+                    <td>Migratory habitat loss</td>
+                    <td>Overgrazing, desertification</td>
+                </tr>
+                <tr onclick="showModal('drylands')">
+                    <td>Drylands & Deserts</td>
+                    <td>18%</td>
+                    <td class="low">0.5 - 1.5 M ha</td>
+                    <td>Water scarcity, desertification</td>
+                    <td>Drought, unsustainable use</td>
+                </tr>
+                <tr onclick="showModal('mountains')">
+                    <td>Mountain Ecosystems</td>
+                    <td>20%</td>
+                    <td class="low">0.1 - 0.2 M ha</td>
+                    <td>Glacier retreat, species shift</td>
+                    <td>Tourism, climate change</td>
+                </tr>
+                <tr onclick="showModal('polar')">
+                    <td>Polar Regions</td>
+                    <td>8%</td>
+                    <td class="low">N/A (Ice Loss)</td>
+                    <td>Ice-dependent species loss</td>
+                    <td>Melting ice, exploitation</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+<p class="table-caption">📊 Data from UN, FAO, IUCN (approximate values)</p>
+
+ <!-- Footer -->
+      <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/life-on-land-logo.png" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+    <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+
+    <!-- Modals for Ecosystem Info -->
+
+<!-- Tropical rainforests -->    
+    <div id="tropical" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('tropical')">&times;</span>
+            <h2>Tropical Rainforests</h2>
+            <img src="images/tropical_rainforest.webp" alt="Tropical Rainforest">
+            <ul class="spaced-list">
+                <li>Home to 50%+ of world’s species.</li>
+                <li>Threats: Palm oil farming, logging, mining.</li>
+                <li>Conservation: Protected zones, eco-agriculture.</li>
+            </ul>
+        </div>
+    </div>
+
+<!-- Temperate Forests -->
+<div id="temperate" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('temperate')">&times;</span>
+        <h2>Temperate Forests</h2>
+        <img src="images/temperate.jpg" alt="Temperate Forest">
+        <ul class="spaced-list">
+            <li>Spread across North America, Europe, East Asia.</li>
+            <li>Rich in deciduous trees (oak, maple, beech).</li>
+            <li>Threatened by urban sprawl, pests, climate change.</li>
+            <li>Support seasonal animal migrations and bird habitats.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Grasslands & Savannas -->
+<div id="grasslands" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('grasslands')">&times;</span>
+        <h2>Grasslands & Savannas</h2>
+        <img src="images/grassland.jpeg" alt="Grasslands and Savannas">
+        <ul class="spaced-list">
+            <li>Dominated by grasses, with few trees/shrubs.</li>
+            <li>Vital for grazing animals and agriculture.</li>
+            <li>Large parts converted for farming and ranching.</li>
+            <li>Home to iconic species like lions, zebras, bison.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Drylands & Deserts -->
+<div id="drylands" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('drylands')">&times;</span>
+        <h2>Drylands & Deserts</h2>
+        <img src="images/dessert.jpg" alt="Drylands and Deserts">
+        <ul class="spaced-list">
+            <li>Low rainfall areas covering 41% of land surface.</li>
+            <li>Support drought-adapted plants & animals (cactus, camels).</li>
+            <li>Vulnerable to overgrazing and desertification.</li>
+            <li>Climate change intensifies drought and soil erosion.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Mountain Ecosystems -->
+<div id="mountains" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('mountains')">&times;</span>
+        <h2>Mountain Ecosystems</h2>
+        <img src="images/mountain.jpg" alt="Mountain Ecosystem">
+        <ul class="spaced-list">
+            <li>Cover 22% of land and host 13% of global population.</li>
+            <li>Provide freshwater to over half of humanity.</li>
+            <li>Threatened by mining, tourism, glacier melt.</li>
+            <li>Critical for species that adapt to high altitudes.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Polar Regions -->
+<div id="polar" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('polar')">&times;</span>
+        <h2>Polar Regions</h2>
+        <img src="images/polar_region.jpg" alt="Polar Region">
+        <ul class="spaced-list">
+            <li>Include the Arctic and Antarctic ecosystems.</li>
+            <li>Rapidly warming—ice melting at alarming rates.</li>
+            <li>Home to penguins, polar bears, seals, whales.</li>
+            <li>Threatened by oil exploration and melting ice sheets.</li>
+        </ul>
+    </div>
+</div>
+
+    <script>
+        function showModal(id) {
+            document.getElementById(id).style.display = 'block';
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target == modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+  <p class="top"><a href="#top">Go top</a></p>
+  
+</body>
+</html>

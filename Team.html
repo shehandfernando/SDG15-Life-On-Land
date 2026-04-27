@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - Life on Land</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        
+        
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom right, #e6f5ea, #f0f9f2);
+            color: #2e4d36;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        
+
+        /* Title */
+        .team-title {
+            text-align: center;
+            padding: 50px 0 20px;
+            font-size: 3rem;
+            color: #1a472a;
+        }
+
+        /* Members Section */
+        .members-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px 40px 60px;
+        }
+
+        .member-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+            width: 260px;
+            padding: 20px;
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .member-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        .member-card img {
+            width: 100%;
+            border-radius: 10px;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .member-card h3 {
+            color: #266d43;
+            margin-top: 12px;
+            font-size: 20px;
+        }
+
+        .member-card p {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .member-card ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            color: #2e4d36;
+        }
+
+        .member-card ul li {
+            margin-bottom: 6px;
+            font-size: 13px;
+
+            
+        }
+
+        body {
+            background-image: url("images/background.gif"); 
+            background-size: cover;        
+            background-repeat: no-repeat;   
+            background-position: center;   
+            background-attachment: fixed;   
+            }
+        
+        .member-card a{
+            color: #000000;
+            padding: 2.5rem;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 15px;
+            font-size: 14px;
+            color: #555;
+            border-top: 1px solid #ccc;
+        }
+
+        footer a {
+            color: #2a7736;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .members-section {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .member-card {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img">
+      <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+    <h1 class="team-title">Our Team</h1>
+
+    <section class="members-section">
+
+        <div class="member-card">
+            <img src="Images/Student_m.jpg" alt="Student 1">
+            <h3>Shehan Fernando</h3>
+            <p>Role: Student 1 Developing</p>
+            <ul>
+                <li>Splash Screen</li>
+                <li>Volunteer Page</li>
+                <li>Home page</li>
+                <li>Table</li>
+                <li>Content Page</li>
+                <li>Page Editor</li>
+                <li>Validation Page</li>
+                <br>
+            </ul>
+            <a href="content_ST1.html">Content page link.</a>
+        </div>
+
+        
+
+        <div class="member-card">
+            <img src="Images/Student_m.jpg" alt="Student 3">
+            <h3>Achira Medagedara</h3>
+            <p>Role: Student 3 Developing</p>
+            <ul>
+                <li>Feedback </li>
+                <li>Team </li>
+                <li>Navbar and template(global css)</li>
+                <li>Content Page</li>
+                <li>Page Editor</li>
+                <li>Validation Page</li>
+                <br>
+            </ul>
+            <a href="content_ST3.html">Content page link.</a>
+        </div>
+
+        <div class="member-card">
+            <img src="Images/Student_f.png" alt="Student 4">
+            <h3>Chandupa Gunarathna</h3>
+            <p>Role: Student 4 Developing</p>
+            <ul>
+                <li>User Profile</li>
+                <li>Site Map</li>
+                <li>Content Page</li>
+                <li>Page Editor</li>
+                <li>Validation Page</li>
+                <br>
+                
+            </ul>
+            <a href="content_ST4.html">Content page link.</a>
+        </div>
+
+    </section>
+
+   <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/Logo.jpeg" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

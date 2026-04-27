@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student - provide your student name</title>
+
+    <link rel="stylesheet" href="css/pageEditor_validator.css"> <!-- External CSS link -->
+    <style>
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2E7D32;
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo {
+      display: flex;
+      align-items: center;
+}
+
+  .logo-img {
+      width: 40px;         /* Control the size */
+      height: 40px;        /* Make height same as width for perfect circle */
+      margin-right: 10px;
+      border-radius: 50%;  /* This makes it round */
+      object-fit: cover;   /* Ensures image doesn't stretch */
+      border: 2px solid #ffffff; /* Optional: adds white border around */
+}
+
+.navbar .menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .menu li {
+    margin: 0 15px;
+}
+
+.navbar .menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 4px;
+}
+
+.navbar .menu li a:hover,
+.navbar .menu li a.active {
+    color: #C8E6C9;
+    border-bottom: 2px solid #C8E6C9;
+}
+
+.site-footer {
+  background-color: #4CAF50;  /* Nature-friendly green */
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, .footer-links, .footer-editors {
+  flex: 1 1 250px;
+  margin: 10px;
+}
+
+.footer-about img.footer-logo {
+  width: 100px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.footer-links h4,
+.footer-editors h4, ul li a {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+
+.footer-links h4,
+.footer-editors h4 {
+  font-size: 1.5rem;
+  color: #1a472a;
+}
+
+.footer-links ul,
+.footer-editors ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-editors ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover, 
+.footer-editors ul li a:hover {
+  color: #ffd700;  /* Gold hover effect */
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}</style>
+</head>
+<body>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    <header id="top">
+           <nav class="navbar">
+        <div class="logo">
+            <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img" style="height: 40px;">
+            <h2>Life on Land</h2>
+        </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+    </header>
+
+    <section class="stud">
+        <h2>Isurangi Chandupa, student role 04</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+             <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="profile-page">User Profile Page</h2><br>
+                <h2>Technical Description</h2>
+                <p>For the User Profile Page (<code>profile.html</code>), the structure was built using HTML5, and CSS3 was applied for styling. <code>&lt;div&gt;</code> elements were strategically used to clearly delineate distinct areas such as the user's avatar, personal information, volunteering details, and interests, ensuring a logical flow. All <code>&lt;img&gt;</code> tags were implemented with descriptive <code>alt</code> attributes to enhance accessibility. Unordered lists (<code>&lt;ul&gt;</code>) were employed to present dynamic information like skills, goals, and volunteering activities in a clean and scannable format. Semantic HTML5 tags such as <code>&lt;section&gt;</code> and <code>&lt;aside&gt;</code> were considered for improved page structure where appropriate. In terms of CSS, <code>border-radius</code> and <code>object-fit</code> were applied for image styling, specifically for creating circular avatars. Flexbox or CSS Grid layouts were utilized to create responsive and visually appealing "cards" or sections for various profile details, allowing for flexible arrangement. A custom CSS percentage bar was implemented using <code>&lt;div&gt;</code> elements with dynamic <code>width</code> and <code>background-color</code> to visually represent progress or skill levels. Furthermore, subtle <code>hover</code> effects were added to interactive elements using CSS <code>transition</code> properties for smooth visual feedback and enhanced user experience.</p>
+                <br> 
+
+                
+                <h2>Accessibility</h2>
+                <p>Accessibility was a paramount consideration throughout the development of my pages. For all images, descriptive <code>alt</code> text was diligently provided, ensuring that users relying on screen readers could fully understand the visual content. Keyboard navigation was prioritized for interactive elements, particularly within the Sitemap's SVG nodes and key elements on the User Profile page. This involved ensuring that elements were naturally focusable or or, where necessary, applying <code>tabindex="0"</code> to allow keyboard users to navigate and interact effectively. The logical heading structure (<code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code>) on my Content Page was carefully planned to provide a clear outline for screen readers, allowing users to jump between sections easily. Additionally, while primarily relying on the global CSS for color palettes, I made conscious efforts to ensure sufficient color contrast for any custom elements to meet WCAG guidelines. All interactive elements also received clear focus indicators.</p>
+
+                <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                     <p><a href="profile.html#profile">Go to the Profile Page Section.</a></p>
+
+                <h3>Link to the page</h3>
+                    <p><a href="profile.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+            <h2 id="site-map">Site Map</h2><br>
+            <h2>Technical Description</h2>
+            <p>The Sitemap Page (<code>sitemap.html</code>) primarily utilizes Scalable Vector Graphics (SVG) for the visual representation of the website hierarchy. Within the SVG, basic shapes like <code>&lt;circle&gt;</code> or <code>&lt;rect&gt;</code> were used to represent individual web pages (nodes), while <code>&lt;line&gt;</code> or <code>&lt;path&gt;</code> elements formed the connections (branches) between these nodes, clearly illustrating parent-child relationships within the site structure. "Parent Pages" were explicitly represented as main nodes, with "Child Pages" visually branching off them, effectively conveying the site's logical flow and navigation paths. CSS was extensively applied directly to the SVG elements to control their appearance, including <code>fill</code> color, <code>stroke</code>, <code>stroke-width</code>, and <code>font-size</code> for text labels. An interactive "color change on hover" effect was implemented for the sitemap nodes using CSS <code>:hover</code> pseudo-class selectors, providing intuitive visual cues to users.</p>
+            <br>
+
+
+            
+            <h2>Accessibility</h2>
+            <p>Accessibility was a paramount consideration throughout the development of my pages. For all images, descriptive <code>alt</code> text was diligently provided, ensuring that users relying on screen readers could fully understand the visual content. Keyboard navigation was prioritized for interactive elements, particularly within the Sitemap's SVG nodes and key elements on the User Profile page. This involved ensuring that elements were naturally focusable or or, where necessary, applying <code>tabindex="0"</code> to allow keyboard users to navigate and interact effectively. The logical heading structure (<code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code>) on my Content Page was carefully planned to provide a clear outline for screen readers, allowing users to jump between sections easily. Additionally, while primarily relying on the global CSS for color palettes, I made conscious efforts to ensure sufficient color contrast for any custom elements to meet WCAG guidelines. All interactive elements also received clear focus indicators.</p>
+            
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="site_map.html#sitemap">Go to the Sitemap Section.</a></p>
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="sitemap.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page</h2>
+                    
+                    <h2>Technical Description</h2>
+                    <p>For your Content Page (<code>content_page_ST4.html</code>), focusing on "The Importance of Forest Conservation," the structure is clearly built with HTML5, and it relies on both a <code>styles.css</code> (likely a global stylesheet) and <code>content_page_ST4.css</code> for its specific styling. The page utilizes a <code>&lt;nav&gt;</code> element for global navigation, demonstrating a consistent site-wide menu with links to various sections of the website, enhancing user experience through clear access points. The main content is enclosed within a <code>&lt;main&gt;</code> tag, which semantically identifies the document's primary content. Within this <code>main</code> section, <code>&lt;section&gt;</code> tags are used to delineate distinct thematic areas, such as the <code>intro-section</code>, <code>biodiversity-section</code>, and <code>climate-change-section</code>, providing clear structural organization and aiding readability. Headings (<code>&lt;h1&gt;</code> and <code>&lt;h2&gt;</code>) are appropriately used to establish a logical content hierarchy, guiding the reader through the topic. Images (<code>&lt;img&gt;</code>) are embedded to visually support the text, and <code>alt</code> attributes are consistently included to ensure accessibility. Unordered lists (<code>&lt;ul&gt;</code>) present key facts and points in an easy-to-digest format. A <code>&lt;footer&gt;</code> element is implemented at the bottom, providing consistent site-wide information including navigation links to other editor pages, which facilitates accountability and team collaboration. While the direct CSS for <code>content_page_ST4.css</code> isn't provided in the HTML, the structure implies the use of CSS for layout (e.g., <code>content-section</code> class), image styling, text formatting, and the responsive design of elements like the navigation bar and footer. The <code>back-to-top</code> link further implies CSS styling for positioning and appearance, likely using <code>position: fixed</code> for persistent visibility.</p>
+                    <br>
+
+
+
+                    <h2>Accessibility</h2>
+                    <p>Accessibility was a paramount consideration throughout the development of your <code>content_page_ST4.html</code>. For all images (like <code>forests.jpg</code>, <code>biodiversity.jpg</code>, <code>climate.jpg</code>), descriptive <code>alt</code> text was diligently provided, ensuring that users relying on screen readers could fully understand the visual content and its context within the topic of forest conservation. The logical heading structure (<code>&lt;h1&gt;</code> for the main title, <code>&lt;h2&gt;</code> for major sections like "Forest as a Home for Biodiversity" and "Role of Forests in Combating Climate Change") was carefully planned. This provides a clear outline for screen readers, allowing users to jump between sections easily and comprehend the content's hierarchy. While specific details on keyboard navigation aren't evident from the HTML (beyond standard link tab order), the foundational structural elements support good accessibility practices. Any interactive elements, such as the "Back to Top" link, would typically receive clear focus indicators through CSS to assist keyboard users. Consistent with overall site design, considerations for color contrast and font readability, which would be defined in your CSS files, are also crucial for the page's accessibility.</p>
+
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="content_page_ST4.html#content">Go to the content page.</a></p>
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="content_page_ST4.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>During the development of my assigned pages, key challenges included implementing the interactive CSS percentage bar on the User Profile page, which demanded meticulous attention to CSS positioning and responsiveness. Another significant hurdle was designing the SVG sitemap to be both visually intuitive and functionally hierarchical, requiring complex manipulation of SVG elements. Additionally, ensuring consistent styling with the global CSS while introducing unique visual elements for my pages required careful management of CSS specificity. These experiences ultimately solidified my problem-solving skills and deepened my understanding of front-end development intricacies.</p> 
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>Discuss how the pages you have created are compliant with Janet regulations governing web page publication. This includes demonstrating your understanding and application of these regulations. Be realistic and truthful.</p> 
+
+                    
+            </section>
+
+            <section>
+    <h2 id="ref">References</h2>
+    <p>Below are the resources used, following a simplified format:</p>
+    <ul class="ref">
+        <li>iStock (2025) <i>iStock.</i> Available at: <a href="https://www.istockphoto.com/">https://www.istockphoto.com/</a> (Last accessed: [Insert Current Date]).</li>
+        <li>W3Schools (2025) <i>W3Schools Online Web Tutorials.</i> Available at: <a href="https://www.w3schools.com/">https://www.w3schools.com/</a> (Last accessed: [Insert Current Date]).</li>
+        <li>University of Westminster - Web Design and Development Module Lecture Notes (for foundational concepts).</li>
+        <li>MDN Web Docs (Mozilla Developer Network) (for in-depth explanations of HTML, CSS, and web APIs).</li>
+    </ul>
+</section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+            <br>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul> 
+                        <li><a href="splash.html">Splash page</a></li>
+                        <li><a href="volunteer.html">Volunteer page</a></li>
+                        <li><a href="content_ST1.html">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul>
+                        <li><a href="#">Home page </a></li>
+                        <li><a href="#">Table page</a></li>
+                        <li><a href="content_ST.html">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul>
+                        <li><a href="feedback.html">Feedback page</a> </li>
+                        <li><a href="Team.html">Team page</a></li>
+                        <li><a href="content_ST3.html">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul>
+                        <li><a href="#">Profile page </a></li>
+                        <li><a href="#">Sitemap page</a></li>
+                        <li><a href="#">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+       <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/life-on-land-logo.png" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+    <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+    </footer>
+</body>
+</html>

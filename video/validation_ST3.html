@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validator Page - Achira Medagedara</title>
+
+    
+    <link rel="stylesheet" href="styles.css">
+    <style>
+  
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    background-color: #e0f0e9; /* light green sidebar */
+    padding: 20px;
+    border: 1px solid #c8e0d0;
+    margin-right: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+}
+
+aside h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside ul li {
+    margin-bottom: 10px;
+}
+
+aside ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+aside ul li a:hover {
+    color: #1a472a;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #000000;
+    background-color: #f5fbf7;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+header {
+    text-align: center;
+    background-color: #2e4d36; /* forest green */
+    color: white;
+    padding: 15px 0;
+    letter-spacing: 1px;
+}
+
+.ref li {
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+.stud {
+    border: rgba(0,0,0,0.1) solid 1px;
+    text-align: center;
+    line-height: 0;
+    background-color: #fafafa; /* muted green bar */
+    color: #000000;
+    margin-top: 8px;
+    padding: 1.5rem 0;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.top {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+}
+
+.top a {
+    padding: 10px 20px;
+    background-color: #58ac5c; /* match contents-nav green */
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.top a:hover {
+    background-color: #1a472a;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+}
+
+img {
+    width: 90%;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.top-level-ul {
+    list-style-type: disc;   /* Bullet points for main list */
+    padding-left: 20px;
+}
+
+/* Remove bullets from nested link lists */
+.top-level-ul ul {
+    list-style-type: none;
+    padding-left: 10px;
+}
+
+/* Style for all sidebar links */
+.top-level-ul a {
+    color: #007BFF;          /* Blue links */
+    text-decoration: none;   /* No underline */
+    font-weight: normal;
+}
+
+/* Optional: Add hover effect */
+.top-level-ul a:hover {
+    text-decoration: underline;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar from Feedback/Team pages -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img">
+      <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+    <header id="top" class="stud">
+        <h1>Achira Medagedara - Student 3</h1>
+    </header>
+
+    <div class="container">
+
+        <main>
+
+            <section>
+                <h2 id="feedback">FeedBack Validation Report</h2><br>
+                <p>The feedback Page passed validation successfully with minor warnings that were corrected. All HTML and CSS follow W3C standards ensuring proper display across devices and browsers.</p>
+                <br><img src="Images/feedback_Val.png" alt="Feedback Page Validation Snapshot">
+                
+                <br>
+                <br>
+                <h3>Back to Page Editor</h3><br>
+                <p><a href="pageEditor_ST3.html#feedback">Go to Feedback Page Section</a></p>
+            </section>
+
+            <section>
+                <h2 id="Team">Team Page Validation Report</h2><br>
+                <p>The Volunte Page met accessibility and HTML validation standards. Improvements were made by adding proper alt texts for images and ensuring semantic headings.</p>
+                <br>
+                <img src="Images/team_val.png" alt="Team Page Validation Snapshot">
+                
+                <br>
+                <br>
+                <h3>Back to Page Editor</h3><br>
+                <p><a href="pageEditor_ST3.html#teampage">Go to Team Page Section</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page Validation Report</h2><br>
+                <p>The Content Page was validated for proper structure, readability, and accessibility. Responsive design was maintained through the use of flexible layout techniques.</p>
+                <br>
+                <img src="Images/content_val.png" alt="Content Page Validation Snapshot">
+                 
+                
+                <br>
+                <br>
+                <h3>Back to Page Editor</h3><br>
+                <p><a href="pageEditor_ST3.html#content">Go to Content Page Section</a></p>
+            </section>
+
+            <p class="top"><a href="#top">Go to Top</a></p>
+        </main>
+
+        <aside>
+            <h3>Core Pages Developed:</h3>
+            <ul class="top-level-ul">
+                <li><strong> Student 1: </strong></li>
+                <ul> 
+                    <li><a href="splash.html">Splash Page </a></li>
+                    <li><a href="home.html">home Page </a></li>
+                    <li><a href="table.html">Profile Page</a></li>
+                    <li><a href="volunteer.html">Volunteer Page</a></li>
+                    <li><a href="content.html">Content Page </a></li>
+                </ul>
+                
+                <li><strong>Student 3 :</strong></li>
+                <ul>
+                    
+                    <li><a href="feedback.html">Feedback Page</a></li>
+                    <li><a href="team.html">Team Page</a></li>
+                    <li><a href="content_ST3.html">Content Page</a></li>
+                </ul>
+                <li><strong> Student 4 : </strong></li>
+                <ul>
+                    <li><a href="profile.html">Profile Page</a></li>
+                    <li><a href="sitemap.html">Sitemap Page</a></li>
+                    <li><a href="content_ST4.html">Content Page</a></li>
+                </ul>
+            </ul>
+        </aside>
+
+    </div>
+
+    </div>
+
+    <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/Logo.jpeg" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+

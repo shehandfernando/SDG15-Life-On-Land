@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer for Life on Land</title>
+
+  <!-- Global styles for navbar, footer, etc. -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Page-specific styles -->
+  <link rel="stylesheet" href="volunteer.css">
+</head>
+
+<!-- Navigstion -->
+  <header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img" style="height: 40px;">
+            <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+  </header>
+
+  <!-- Page Title -->
+  <div style="text-align:center; color: black; padding: 40px 20px 10px;">
+    <h1>Volunteer & Protect Terrestrial Ecosystems</h1>
+    <p>Explore volunteering programs dedicated to conserving forests, combating desertification, and protecting biodiversity.</p>
+  </div>
+
+  <!-- Horizontal Scrolling Programs -->
+  <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin: 20px;">
+    <button class="scroll-btn" onclick="document.querySelector('.scroll-container').scrollLeft -= 300">⬅</button>
+    <div class="scroll-container">
+
+      <div class="program-card">
+        <img src="images/reforestation.jpg" alt="Reforestation">
+        <div class="program-details">
+          <h3>Forest Reforestation</h3>
+          <p>Join efforts to plant native trees and restore forest areas.</p>
+          <div class="program-meta">
+            📍 Amazon Rainforest<br>
+            🗓 2-4 weeks<br>
+            💰 $500
+          </div>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <img src="images/wildlife_conservation.jpg" alt="Wildlife">
+        <div class="program-details">
+          <h3>Wildlife Sanctuary</h3>
+          <p>Help endangered species and support sanctuary operations.</p>
+          <div class="program-meta">
+            📍 African Savanna<br>
+            🗓 1-3 months<br>
+            💰 $1200
+          </div>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <img src="images/sustainable_agriculture.jpg" alt="Farming">
+        <div class="program-details">
+          <h3>Sustainable Farming</h3>
+          <p>Learn eco-farming methods and help local agriculture.</p>
+          <div class="program-meta">
+            📍 Rural India<br>
+            🗓 3-6 weeks<br>
+            💰 $750
+          </div>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <img src="images/desertification.jpg" alt="Desert">
+        <div class="program-details">
+          <h3>Desert Reclamation</h3>
+          <p>Combat desertification through planting and irrigation.</p>
+          <div class="program-meta">
+            📍 Sahel Region<br>
+            🗓 1 month<br>
+            💰 $900
+          </div>
+        </div>
+      </div>
+
+      <div class="program-card">
+        <img src="images/urban_greening.jpg" alt="Urban">
+        <div class="program-details">
+          <h3>Urban Greening</h3>
+          <p>Create gardens in cities and promote nature access.</p>
+          <div class="program-meta">
+            📍 Major City Parks<br>
+            🗓 Weekends<br>
+            💰 Free
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <button class="scroll-btn" onclick="document.querySelector('.scroll-container').scrollLeft += 300">➡</button>
+  </div>
+
+  <!-- Reviews Section -->
+  <section class="reviews">
+    <h1>What Volunteers Say</h1>
+    <div class="rating-card">
+      <p class="rating-summary">
+        ⭐ <span class="rating-number">9.2/10</span> - Excellent
+        <span class="rating-reviews">(95 Reviews)</span>
+      </p>                                                                                                                                                                     
+    </div>
+
+    <div class="review-container">
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐⭐</h4>
+        <h4>Transformative Reforestation Experience!</h4>
+        <p>
+          "Planting trees in the Amazon was truly life-changing. I felt like I
+          was making a tangible difference and learned so much about forest
+          ecology. Highly recommend!" <a href="#">See More</a>
+        </p>
+        <span>- Anya Sharma, April 2025</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐☆</h4>
+        <h4>Rewarding Wildlife Work!</h4>
+        <p>
+          "Working with the elephants was incredible, though challenging. The
+          sanctuary staff were passionate, and I gained invaluable experience.
+          Some long days, but worth it." <a href="#">See More</a>
+        </p>
+        <span>- Shehan D, March 2025</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐⭐</h4>
+        <h4>Eye-Opening Farm Experience!</h4>
+        <p>
+          "I loved learning about sustainable agriculture in rural India. The
+          community was so welcoming, and I appreciate understanding where our
+          food comes from." <a href="#">See More</a>
+        </p>
+        <span>- Eric Fernando, Feb 2025</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐☆</h4>
+        <h4>Meaningful Desert Reclamation Efforts!</h4>
+        <p>
+          "It was inspiring to see arid land transform with our efforts. The
+          desert can be tough, but the impact we had was undeniable. More
+          hands would make it even faster!"<a href="#">See More</a>
+        </p>
+        <span>- Rosa Fernando, Jan 2025</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐⭐</h4>
+        <h4>Great Urban Greening Initiative!</h4>
+        <p>
+          "Volunteering at the community garden was a breath of fresh air.
+          It's wonderful to bring more nature into the city and connect with
+          neighbors."<a href="#">See More</a>
+        </p>
+        <span>- Shane Edrian, Dec 2024</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐⭐</h4>
+        <h4>Breathtaking Mountain Conservation!</h4>
+        <p>
+          "The views were incredible, and knowing we were preserving such a
+          delicate ecosystem made the effort worthwhile. It's a physically
+          demanding but rewarding program." <a href="#">See More</a>
+        </p>
+        <span>- Sarah Jenkins, Nov 2024</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐⭐</h4>
+        <h4>Transformative Reforestation Experience!</h4>
+        <p>
+          "Planting trees in the Amazon was truly life-changing. I felt like I
+          was making a tangible difference and learned so much about forest
+          ecology. Highly recommend!" <a href="#">See More</a>
+        </p>
+        <span>- Anya Sharma, April 2025</span>
+      </div>
+      <div class="review-card">
+        <h4>⭐⭐⭐⭐☆</h4>
+        <h4>Rewarding Wildlife Work!</h4>
+        <p>
+          "Working with the elephants was incredible, though challenging. The
+          sanctuary staff were passionate, and I gained invaluable experience.
+          Some long days, but worth it." <a href="#">See More</a>
+        </p>
+        <span>- David Chen, March 2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback Form -->
+  <section class="feedback">
+    <h2>Share Your Experience</h2>
+    <form>
+      <div class="rating-input">
+        <label><input type="radio" name="rating" value="1" > 😊</label>
+        <label><input type="radio" name="rating" value="2" > 😃</label>
+        <label><input type="radio" name="rating" value="3" > 😁</label>
+        <label><input type="radio" name="rating" value="4" > 🤩</label>
+        <label><input type="radio" name="rating" value="5" > 😍</label>
+      </div>
+      <textarea placeholder="Write your review here..."></textarea>
+      <div class="form-buttons">
+        <button type="submit" class="submit-btn">Submit Feedback</button>
+        <button type="button" class="cancel-btn">Cancel</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+        <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/life-on-land-logo.png" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script>
+    document.querySelector(".submit-btn").addEventListener("click", function (e) {
+      const review = document.querySelector("textarea").value.trim();
+      if (!review) {
+        e.preventDefault();
+        alert("Please write something before submitting.");
+      } else {
+        alert("Thank you for submitting! Your feedback keeps us going.");
+      }
+    });
+
+    document.querySelector(".cancel-btn").addEventListener("click", function () {
+      document.querySelector("textarea").value = "";
+    });
+  </script>
+    <p class="top"><a href="#top">Go top</a></p>
+</body>
+</html>

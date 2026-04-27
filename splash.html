@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFE ON LAND - SDG 15 Splash Screen</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&display=swap");
+
+      body {
+        font-family: "Raleway", sans-serif;
+        /* Set the GIF as the background image */
+        background-image: url("images/Splash.gif"); /* Using a generic name, save your GIF as this name */
+        background-size: cover; /* Ensures the image covers the entire page */
+        background-position: center; /* Centers the image */
+        background-repeat: no-repeat; /* Prevents image from repeating */
+        height: 100vh; /* Full height of the viewport */
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        position: relative; /* Needed for overlay effect */
+        overflow: hidden; /* Hide scrollbars if content overflows slightly */
+      }
+
+      /* Overlay to make text more readable on top of the GIF */
+      body::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(
+          0,
+          0,
+          0,
+          0.4
+        ); /* Dark semi-transparent overlay */
+        z-index: 1; /* Place overlay above background, below content */
+      }
+
+      /* Ensure all content is above the overlay */
+      .logo-container,
+      h1,
+      .sdg-tag,
+      .center_div,
+      .students-container {
+        position: relative;
+        z-index: 2; /* Place content above the overlay */
+      }
+
+.logo-container {
+  margin-bottom: 20px;
+}
+
+.logo-container img {
+  max-width: 76.66px; /* 1/3 of previous size */
+  width: 76.66px; /* Ensure fixed width */
+  height: 76.66px; /* Ensure square shape */
+  border-radius: 50%; /* Make it a circle */
+  object-fit: cover; /* Ensure it doesn’t look distorted */
+}
+
+
+      h1 {
+        font-family: "Raleway", sans-serif;
+        color: white; /* Changed to white for better contrast on dark overlay */
+        text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7); /* Stronger shadow for readability */
+        font-size: 300%; /* Adjusted for better fit with logo */
+        margin-bottom: 10px;
+        margin-top: 4px;
+      }
+
+      .sdg-tag {
+        color: white; /* Changed to white */
+        font-size: 150%;
+        margin-bottom: 30px;
+        text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.7);
+      }
+
+      .center_div {
+        width: 80%;
+        max-width: 700px; /* Max width for readability */
+        background-color: rgba(
+          255,
+          255,
+          255,
+          0.4
+        ); /* More transparent for background visibility */
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        margin-bottom: 30px;
+      }
+
+      p {
+        font-weight: bold;
+        font-size: larger;
+        color: #333; /* Keep dark for readability on lighter background of div */
+      }
+
+      .students-container {
+        background-color: rgba(255, 255, 255, 0.3); /* More transparent */
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        width: 80%;
+        max-width: 400px;
+        padding: 15px;
+      }
+
+      h2 {
+        text-align: center;
+        color: #161616;
+        font-size: 28px;
+        margin-bottom: 20px;
+      }
+
+      .student-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .student-item {
+        background-color: rgba(240, 240, 240, 0.5); /* More transparent */
+        padding: 12px;
+        border: 1px solid rgba(200, 200, 200, 0.5);
+        border-radius: 5px;
+        margin-bottom: 8px;
+        font-size: 18px;
+        color: #000000;
+        transition: background-color 0.3s ease;
+      }
+
+      .student-item:hover {
+        background-color: rgba(
+          230,
+          255,
+          230,
+          0.7
+        ); /* Lighter green with transparency on hover */
+        cursor: pointer;
+      }
+    </style>
+    <script>
+      // Redirect to home.html after 4 seconds
+      setTimeout(function () {
+        window.location.href = "home.html";
+      }, 4000);
+    </script>
+  </head>
+  <body>
+    <div class="logo-container">
+      <img src="images/life-on-land-logo.png" alt="LIFE ON LAND SDG 15 Logo">
+    </div>
+    <h1>LIFE ON LAND</h1>
+    <div class="sdg-tag">SDG-15</div>
+    <div class="center_div">
+      <p>
+        This website is dedicated to promoting the sustainable use of
+        terrestrial ecosystems, combating desertification, halting and reversing
+        land degradation, and halting biodiversity loss. Explore the vital
+        importance of life on land and how we can protect and restore our
+        planet's terrestrial natural habitats.
+      </p>
+    </div>
+    <div class="students-container">
+      <h2><b>Our Team</b></h2>
+      <ul class="student-list">
+        <li class="student-item">W.A.S.D.Fernando - w2153008</li>
+        <li class="student-item">Achira Medagedara - w2149659</li>
+        <li class="student-item">H.R.I.C.Gunarathna - w2153624</li>
+      </ul>
+    </div>
+  </body>
+</html>

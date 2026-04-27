@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student - provide your student name</title>
+
+    <link rel="stylesheet" href="css/pageEditor_validator.css"> <!-- External CSS link -->
+    <style>
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2E7D32;
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo {
+      display: flex;
+      align-items: center;
+}
+
+  .logo-img {
+      width: 40px;         /* Control the size */
+      height: 40px;        /* Make height same as width for perfect circle */
+      margin-right: 10px;
+      border-radius: 50%;  /* This makes it round */
+      object-fit: cover;   /* Ensures image doesn't stretch */
+      border: 2px solid #ffffff; /* Optional: adds white border around */
+}
+
+.navbar .menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .menu li {
+    margin: 0 15px;
+}
+
+.navbar .menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 4px;
+}
+
+.navbar .menu li a:hover,
+.navbar .menu li a.active {
+    color: #C8E6C9;
+    border-bottom: 2px solid #C8E6C9;
+}
+
+.site-footer {
+  background-color: #4CAF50;  /* Nature-friendly green */
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, .footer-links, .footer-editors {
+  flex: 1 1 250px;
+  margin: 10px;
+}
+
+.footer-about img.footer-logo {
+  width: 100px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.footer-links h4,
+.footer-editors h4, ul li a {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+
+.footer-links h4,
+.footer-editors h4 {
+  font-size: 1.5rem;
+  color: #1a472a;
+}
+
+.footer-links ul,
+.footer-editors ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-editors ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover, 
+.footer-editors ul li a:hover {
+  color: #ffd700;  /* Gold hover effect */
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}</style>
+</head>
+<body>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    <header id="top">
+           <nav class="navbar">
+        <div class="logo">
+            <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img" style="height: 40px;">
+            <h2>Life on Land</h2>
+        </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+    </header>
+
+    <section class="stud">
+        <h2>Isurangi Chandupa, student role 04</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+             <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="splash">Splash Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The Splash page sets the tone for the whole website. It uses simple but effective HTML structure like {header} for the top area and {section} for main content to keep everything organized and easy to navigate. The CSS uses Flexbox to center the content perfectly on the screen, making sure visitors immediately see the main message. The colors and fonts were chosen to reflect a fresh, natural vibe, using green tones and clean, readable sans-serif fonts. Responsive design is built in so the page looks great on phones, tablets, and desktops.</p> 
+                    
+                    <h3>Accessibility</h3>
+                        <p>Accessibility was a big focus here. All images have meaningful alternative text for screen readers. The navigation is keyboard-friendly, and semantic HTML tags help assistive technologies understand the page layout.</p>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#splashVal">Splash Page Validation</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p><a href="splash.html">Splash Page.</a></p>
+            </section>
+
+            <section>
+                <h2 id="home">Home Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The Home page expands on the structure by introducing several sections with key information and calls to action. HTML tags like {nav} {section}, and {footer} are used semantically to help organize content and make it easy to read. The page uses CSS Grid for laying out different parts side by side, giving a clean and modern look. </p> 
+
+                    <h3>Accessibility</h3>
+                        <p>We kept accessibility in mind by ensuring landmarks like navigation and footer are easy to find for screen readers. Focus states on buttons and links are clear for users. </p>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#homeVal">Home Page Validation</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="home.html">Home Pagw</a></p>
+            </section>
+
+            <section>
+                <h2 id="volunteer">Volunteer Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>This page features scrollable cards showcasing volunteer programs. We used CSS Flexbox combined with horizontal scrolling (overflow-x: auto) to create a smooth sideways scroll without extra libraries. Scroll buttons were added using simple JavaScript to make navigation easier, especially on desktop. The volunteer feedback form uses proper form elements with labels, so users can submit their details easily and accurately.</p> 
+                    
+                    <h3>Accessibility</h3>
+                        <p>Much like the home page we kept accessibility in mind by ensuring landmarks like navigation and footer are easy to find for screen readers. Focus states on buttons and links are clear for users and also appealing.</p>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#volunteerVal">Volunteer Page Validation</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p><a href="volunteer.html">Volunteer Page</a></p>
+            </section>
+
+            <section>
+                <h2 id="table">Table Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The Table page presents detailed data using HTML tables. We used semantic tags like {thead}, {tbody}, and {th} to keep the data organized and accessible. Each row is clickable to open a modal popup that gives more info about the ecosystem, which is hidden by default and shown via JavaScript when triggered. </p> 
+                    
+                    <h3>Accessibility</h3>
+                        <p>Table headers help screen readers understand the data properly. Modal close buttons are easy to find and use via keyboard. Images inside modals have alt text describing them. The overall design keeps keyboard users and screen reader users in mind.</p>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#tablehVal">Table Page validation</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p><a href="table.html">Table Page</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>This page focuses on delivering textual content in a clear, readable format. Sections and headings break up the content logically.The CSS keeps paragraphs within a comfortable reading width and uses generous spacing to avoid clutter. </p> 
+
+                    <h3>Accessibility</h3>
+                        <p>Clear semantic structure helps assistive tech navigate the page. Color contrasts and font sizes support readability. Images have alt attributes.</p>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#contentVal">Content Page Validation</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="content.html">Content Page</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>One of the trickiest parts was getting the modals on the Table page to work smoothly—making sure they opened and closed correctly, and that keyboard users could navigate them easily. Another challenge was creating a smooth, user-friendly horizontal scroll on the Volunteer page without relying on heavy scripts. I learned the value of semantic HTML for accessibility and how important testing with validators is to catch errors early. This project helped me appreciate balancing design aesthetics with usability and accessibility.</p> 
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>All pages comply with Janet regulations by ensuring content is accessible to all users. This means clear navigation, proper alt text on images, and sufficient color contrast. The site avoids flashing or distracting elements, protects user data by only collecting necessary info in feedback forms, and follows security best practices by limiting inline scripts and keeping code validated and clean.</p> 
+
+                    
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                <p>Provide links to resources you used following a consistent format (e.g., APA, MLA, or a simplified style). For example:<br><br>
+                    <ul class="ref">
+                        <li>Pexels (2025). <i>Pexels.</i> Available at: <a href="https://www.pexels.com/" target="_blank">https://www.pexels.com/</a> (Last accessed: 6 July 2025).</li>
+                        <li>Duckett, J. (2011). <i>HTML and CSS: Design and Build Websites.</i> John Wiley & Sons, Indianapolis.</li>
+                        <li>W3C (2025). <i>HTML Validator.</i> Available at: <a href="https://validator.w3.org/" target="_blank">https://validator.w3.org/</a> (Last accessed: 3 July 2025).</li>
+                        <li>MDN Web Docs (2025). <i>CSS Flexbox.</i> Available at: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox" target="_blank">https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox</a> (Last accessed: 1 July 2025).</li>
+                        <li>UN SDG (2025). <i>Goal 15: Life on Land.</i> Available at: <a href="https://sdgs.un.org/goals/goal15" target="_blank">https://sdgs.un.org/goals/goal15</a> (Last accessed: 5 July 2025).</li>
+                    </ul>
+
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+            <br>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul> 
+                        <li><a href="#splash">Splash page</a></li>
+                        <li><a href="#home">Home page</a></li>
+                        <li><a href="#volunteer">Volunteer page</a></li>
+                        <li><a href="#table">Table page</a></li>
+                        <li><a href="#content">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+       <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/life-on-land-logo.png" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+    <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+    <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+    </footer>
+</body>
+</html>

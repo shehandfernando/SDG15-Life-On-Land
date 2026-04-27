@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page editor</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9fdf7; /* soft eco background */
+            color: #333;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row-reverse;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        main {
+            flex: 3;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #e0f0e9; /* light green sidebar */
+            padding: 20px;
+            border: 1px solid #c8e0d0;
+            margin-right: 20px;
+            border-radius: 8px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+        }
+
+        aside h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        aside ul li {
+            margin-bottom: 10px;
+        }
+
+        aside ul li a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        aside ul li a:hover {
+            color: #1a472a;
+        }
+
+        section {
+            margin-bottom: 20px;
+            padding: 20px;
+            border: 1px solid #d0e0d8;
+            background-color: #f5fbf7;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        section li {
+            margin-left: 1rem;
+        }
+
+        /* header, footer {
+            text-align: center;
+            background-color: #2e4d36; 
+            color: white;
+            padding: 15px 0;
+            letter-spacing: 1px;
+        } */
+
+        .ref li {
+            list-style: none;
+            padding-bottom: 9px;
+        }
+
+        .stud {
+            text-align: center;
+            line-height: 0;
+            background-color: #fafafa; /* muted green bar */
+            color: #000000;
+            margin-top: 8px;
+            padding: 1.5rem 0;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .top {
+            position: fixed;
+            bottom: 5%;
+            right: 5%;
+        }
+
+        .top a {
+            padding: 10px 20px;
+            background-color: #58ac5c; /* match contents-nav green */
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: bold;
+            border: none;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .top a:hover {
+            background-color: #1a472a;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+
+
+        .top-level-ul ul {
+            margin: 1rem;
+            list-style: square;
+            padding: 0;
+        }
+
+        .top-level-ul li {
+            margin-bottom: 10px;
+        }
+</style>
+
+</head>
+<body>
+    <header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img">
+      <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+    </header>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    
+
+    <section class="stud">
+        <h2>Achira Medagedara(Student 3)</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section>
+                <h2 id="feedback">Feedback Page</h2><br>
+                <h2>Technical Description</h2>
+                <ul>
+                    <li>The Feedback Page is built using <strong>HTML</strong> for structure and <strong>CSS</strong> for styling.</li>
+                    <li>Semantic HTML tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code>, and <code>&lt;fieldset&gt;</code> are used to organize content clearly.</li>
+                    <li>The feedback form uses form elements such as <code>&lt;input&gt;</code>, <code>&lt;textarea&gt;</code>, and <code>&lt;select&gt;</code> to gather user responses.</li>
+                    <li><code>&lt;legend&gt;</code> and <code>&lt;fieldset&gt;</code> are used to group related form inputs for better structure.</li>
+                    <li><strong>CSS Flexbox</strong> is used to create a responsive design that works well on various screen sizes.</li>
+                    <li>Consistent use of <strong>padding</strong>, <strong>margin</strong>, and <strong>border-radius</strong> enhances readability and layout aesthetics.</li>
+                    <li>Hover effects and soft green color themes reflect the “Life on Land” topic visually and consistently.</li>
+                    <li><strong>Media queries</strong> are used to adjust the layout for mobile, tablet, and desktop views.</li>
+                </ul>
+                <br> 
+
+                
+                <h2>Accessibility</h2>
+                <ul>
+                    <li>All form fields have associated <code>&lt;label&gt;</code> elements linked using the <code>for</code> attribute, improving screen reader support.</li>
+                    <li>Required fields are marked using the <code>required</code> attribute to help users know which fields must be completed.</li>
+                    <li>Correct input types such as <code>email</code>, <code>tel</code>, and <code>date</code> enhance accessibility and mobile experience.</li>
+                    <li>Clear use of headings like <code>&lt;h2&gt;</code> and <code>&lt;h3&gt;</code> provides logical content structure for assistive technologies.</li>
+                    <li>High color contrast between text and background supports users with visual impairments.</li>
+                    <li>The consistent navigation bar allows for easy keyboard and screen reader navigation across the website.</li>
+                    <li>The overall layout is designed to ensure all users, including those with disabilities, can access and use the page comfortably.</li>
+                </ul>
+                    <br>
+
+                <h3>Link to the feedback validation </h3> <!-- Update the path to link the Page Editor with the splash page -->
+                    <p><a href="validation_ST3.html#feedback">Include a link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <br>
+                <h3>Link to the feedback page</h3>
+                    <p><a href="feedback.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+            <h2 id="teampage">Team Page</h2><br>
+            <h2>Technical Description</h2>
+            <ul>
+                <li>The Teams Page is designed using <strong>HTML5</strong> and <strong>CSS3</strong> for a clean, responsive layout.</li>
+                <li>The structure uses semantic tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code> to ensure logical content flow.</li>
+                <li>Each team member’s details are displayed using a combination of <code>&lt;div&gt;</code>, <code>&lt;h3&gt;</code>, <code>&lt;p&gt;</code>, and images.</li>
+                <li><strong>Flexbox</strong> and <strong>Grid</strong> techniques are used for arranging team cards in a responsive grid that adjusts on smaller screens.</li>
+                <li>The navigation bar is styled to match the website’s green theme, using consistent font choices and hover effects for interactivity.</li>
+                <li>Cards feature <strong>border-radius</strong>, <strong>box-shadow</strong>, and proper <strong>padding</strong> for a modern, visually appealing look.</li>
+                <li>External CSS in <code>Global.css</code> ensures uniform design across all pages including the Teams Page.</li>
+            </ul>
+            <br>
+
+
+            
+            <h2>Accessibility</h2>
+            <ul>
+                <li>All team member images include descriptive <code>alt</code> text for visually impaired users.</li>
+                <li>Consistent use of headings (<code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code>) helps screen readers understand content hierarchy.</li>
+                <li>The navigation bar and team cards are accessible using the keyboard, with clearly visible links.</li>
+                <li>Readable font sizes, sufficient color contrast, and accessible button styles enhance usability for users with visual challenges.</li>
+                <li>Responsive design ensures that the page is fully functional on desktops, tablets, and mobile devices, including screen readers.</li>
+                <li>Interactive elements such as links have <strong>hover states</strong> and <strong>focus outlines</strong> to improve keyboard navigation and visibility.</li>
+            </ul>
+            
+                    <br>
+
+                    <h3>Link to the team validation </h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST3.html#team">Include a link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <br>
+                    <h3>Link to team the page</h3>
+                        <p><a href="Team.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page</h2>
+                    
+                    <h2>Technical Description</h2>
+                    <ul>
+                        <li>The Content Page is built using <strong>HTML5</strong> structure with semantic tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> for clear content separation.</li>
+                        <li>A fixed side <code>&lt;nav&gt;</code> (Table of Contents) is used for smooth internal navigation, enhancing user experience on long pages.</li>
+                        <li>The main content is divided into multiple <code>&lt;section&gt;</code> tags, each with unique IDs to allow linking and better accessibility.</li>
+                        <li>Images are added using the <code>&lt;img&gt;</code> tag with descriptive <code>alt</code> text to visually enrich each section and support accessibility.</li>
+                        <li><strong>CSS Flexbox</strong> is used for a two-column responsive layout, with media queries ensuring mobile-friendliness.</li>
+                        <li>Headings (<code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code>) follow a clear hierarchy, making content easy to read and scan.</li>
+                        <li>Consistent font styles, padding, and color scheme align with the overall website design.</li>
+                    </ul>
+                    <br>
+
+
+
+                    <h2>Accessibility</h2>
+                    <ul>
+                        <li>Descriptive <code>alt</code> text for every image helps visually impaired users understand visual content through screen readers.</li>
+                        <li>Keyboard navigation is fully supported via logical structure and focusable links in the Table of Contents.</li>
+                        <li>Proper heading levels assist screen readers in navigating sections effectively.</li>
+                        <li>Color contrast between text and background ensures readability for users with visual impairments.</li>
+                        <li>Responsive design ensures that content adapts to all screen sizes, improving accessibility on mobile devices.</li>
+                        <li>Hover effects and focus indicators on navigation links help users with limited dexterity or keyboard navigation.</li>
+                    </ul>
+                    <br>
+
+                    <h3>Link to the content validation </h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST3.html#content">Include a link to the validation page</a>, use the marker to jump to the corresponding section of the validation page.</p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <br>
+                    <h3>Link to the content page</h3>
+                        <p><a href="content_ST3.html">Include a link to the actual page you describe.</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>While creating the Feedback, Team, and Content pages, I faced challenges with keeping the layout organized and the text readable. It was sometimes difficult to manage the positioning of images and text, but by using clear headings, spacing,
+                         and simple styling, I was able to solve it. Adding images with correct alt text and labels for form elements helped improve accessibility. I also learned the importance of keeping the design consistent across all pages by using the same colors, fonts, and link styles.
+                         This process helped me understand how to create cleaner and more user-friendly web pages.</p> 
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                     <ul>
+                    <li><strong>Accessibility Compliance:</strong> The pages follow WCAG 2.1 guidelines by using semantic HTML, ensuring sufficient color contrast, and providing alternative text for images to accommodate users with disabilities.</li>
+                    <li><strong>Content Integrity:</strong> All information provided is factually accurate and appropriately cited where necessary, avoiding misinformation or misleading content.</li>
+                    <li><strong>Privacy & Data Protection:</strong> No personal user data is collected or stored, ensuring compliance with GDPR principles.</li>
+                    <li><strong>Copyright & Attribution:</strong> Images and content sourced externally are properly attributed, following copyright regulations.</li>
+                </ul>
+            
+                <p>These measures ensure that the website aligns with ethical and legal web publishing standards while maintaining accessibility and usability for all users.</p>
+            </section>
+
+                    
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                <br><br>
+                    <ul class="ref">
+                        <li>W3schools.com (no date a) W3Schools Online Web Tutorials. Available at: https://www.w3schools.com/css/default.asp. (Accessed: 05 July 2025). .</li>
+                        <li>W3schools.com (no date) W3Schools Online Web Tutorials. Available at: https://www.w3schools.com/html/default.asp. (Accessed: 05 July 2025). </li>
+                        <li>(No date) How to make a back-to-top button using CSS and HTML only? - stack overflow. Available at: https://stackoverflow.com/questions/32102747/how-to-make-a-back-to-top-button-using-css-and-html-only. (Accessed: 06 July 2025). </li>
+                    </ul>
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+            <br>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul> 
+                        <li><a href="splash.html">Splash page</a></li>
+                        <li><a href="home.html">Home page</a></li>
+                        <li><a href="volunteer.html">Volunteer page</a></li>
+                        <li><a href="Table.html">Table page </a></li>
+                        <li><a href="content_ST1.html">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul>
+                        <li><a href="feedback.html">Feedback page</a> </li>
+                        <li><a href="Team.html">Team page</a></li>
+                        <li><a href="Global.css">Global css file</a></li>
+                        <li><a href="content_ST3.html">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul>
+                        <li><a href="profile.html">Profile page </a></li>
+                        <li><a href="site.html">Sitemap page</a></li>
+                        <li><a href="content_ST4.html">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+   
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/Logo.jpeg" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-editors">
+        <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

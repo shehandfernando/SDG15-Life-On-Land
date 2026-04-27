@@ -1,0 +1,97 @@
+
+/* New/Revised styles for content sections */
+.content-section {
+    padding: 20px;
+    max-width: 960px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.intro-section,
+.biodiversity-section,
+.climate-change-section {
+    width: 600px; /* Images will be exactly 600px wide */
+    max-width: 100%; /* Ensures they don't go wider than the container on small screens */
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto; /* Keep centered */
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Make topic (h1 and h2) green */
+.intro-section h1,
+.biodiversity-section h2,
+.climate-change-section h2 {
+    color: #2E7D32; /* Green color for topics */
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.intro-section p,
+.biodiversity-section p,
+.climate-change-section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Center images */
+.intro-section img,
+.biodiversity-section img,
+.climate-change-section img {
+    max-width: 100%; /* Or whatever percentage you prefer for width */
+    height: 300px; /* Adjust this value to your desired height (e.g., 200px, 300px) */
+    object-fit: cover; /* This is crucial: it will crop the image to fit the new height without distorting it */
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Bullet points for lists */
+.biodiversity-section ul,
+.climate-change-section ul {
+    list-style: disc inside; /* Standard bullets */
+    margin-bottom: 15px;
+    padding-left: 20px; /* Indent the list items */
+}
+
+.biodiversity-section li,
+.climate-change-section li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Table styles (from your original CSS, assuming a table might be used) */
+.day-header {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    padding: 8px;
+    text-align: center;
+}
+
+.available {
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px; /* Added for spacing above the table */
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+

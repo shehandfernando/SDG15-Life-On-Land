@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validator Page Student - provide your student name</title>
+
+    <link rel="stylesheet" href="css/pageEditor_validator.css"> <!-- External CSS link -->
+    <style>.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2E7D32;
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo {
+      display: flex;
+      align-items: center;
+}
+
+  .logo-img {
+      width: 40px;         /* Control the size */
+      height: 40px;        /* Make height same as width for perfect circle */
+      margin-right: 10px;
+      border-radius: 50%;  /* This makes it round */
+      object-fit: cover;   /* Ensures image doesn't stretch */
+      border: 2px solid #ffffff; /* Optional: adds white border around */
+}
+
+.navbar .menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .menu li {
+    margin: 0 15px;
+}
+
+.navbar .menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 4px;
+}
+
+.navbar .menu li a:hover,
+.navbar .menu li a.active {
+    color: #C8E6C9;
+    border-bottom: 2px solid #C8E6C9;
+}
+
+.site-footer {
+  background-color: #4CAF50;  /* Nature-friendly green */
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, .footer-links, .footer-editors {
+  flex: 1 1 250px;
+  margin: 10px;
+}
+
+.footer-about img.footer-logo {
+  width: 100px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.footer-links h4,
+.footer-editors h4, ul li a {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+
+.footer-links h4,
+.footer-editors h4 {
+  font-size: 1.5rem;
+  color: #1a472a;
+}
+
+.footer-links ul,
+.footer-editors ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-editors ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover, 
+.footer-editors ul li a:hover {
+  color: #ffd700;  /* Gold hover effect */
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}</style>
+
+</head>
+<body>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    <header id="top">
+        <nav class="navbar">
+        <div class="logo">
+            <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img" style="height: 40px;">
+            <h2>Life on Land</h2>
+    </div>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="table.html">Table</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="sitemap.html">Sitemap</a></li>
+    </ul>
+  </nav>
+
+    </header>
+
+    <section class="stud">
+        <h2>Isurangi Chandupa, student role 04</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update the content of the following sections with the information that corresponds to the pages you implemented  -->
+
+            <section>
+                <h2 id="splashVal">Splash Page validation report</h2>
+                    <p>Splash screen makes the first impression for the user, so it was created with more dilligence.</p> 
+                    <img src="validationSnapshots/splash.png">
+                                    
+                <h3>Back to Page Editor page</h3>
+                    <p><a href="pageEditor_ST1.html#splash">Splash Page Editor.</a></p>
+                <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+            </section>
+            <section>
+                <h2 id="homeVal">Home Page validation report</h2>
+                    <p>Made sure to implement a clean and appealing Home Page for the user.</p> 
+                    <img src="validationSnapshots/home.png">
+                                    
+                <h3>Back to Page Editor page</h3>
+                    <p><a href="pageEditor_ST1.html#home">Home Page Editor.</a></p>
+                <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+            </section>
+
+            <section>
+                <h2 id="volunteerVal">Volunteer Page validation report</h2>
+                <p>Did the best to make use of CSS Flexbox combined with horizontal scrolling to create a smooth sideways scroll without extra libraries.</p>
+                    <img src="validationSnapshots/volunteer.png">
+                                    
+                <h3>Back to Page Editor page</h3>
+                    <p><a href="pageEditor_ST1.html#volunteer">Volunteer Page Editor</a></p>
+                <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+            </section>
+
+            <section>
+                <h2 id="tableVal">Table Page validation report</h2>
+                <p>Summarized the Global situation in relation to SDG-15.</p>
+                    <img src="validationSnapshots/table.png">
+                                    
+                <h3>Back to Page Editor page</h3>
+                    <p><a href="pageEditor_ST1.html#table">Table Page Editor</a></p>
+                <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+            </section></a></p>
+
+            <section>
+                <h2 id="contentVal">Content Page validation report</h2>
+                <p>Made sure to introduce Urban Greening in the simplest way.</p>
+                    <img src="validationSnapshots/content.png">
+                                    
+                <h3>Back to Page Editor page</h3>
+                    <p><a href="pageEditor_ST1.html#content">Content Page Editor.</a></p>
+                <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+            </section></a></p>
+
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+        <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="top-level-ul">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul> 
+                        <li><a href="#splashVal">Splash page validation</a></li>
+                        <li><a href="#volunteerVal">Volunteer page validation</a></li>
+                        <li><a href="#homeVal">Home page validation</a></li>
+                        <li><a href="#tableVal">Table page validation</a></li>
+                        <li><a href="#contentVal">Content page validation</a></li>
+                    </ul>
+            </ul>
+        </aside>
+    </div>
+
+       <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/life-on-land-logo.png" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="profile.html">User Profile</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </div>
+
+    <div class="footer-editors">
+      <h4>Editors</h4>
+        <ul>
+          <li><a href="pageEditor_ST1.html">Student 01 - Page Editor</a></li>
+          <li><a href="pageEditor_ST3.html">Student 03 - Page Editor</a></li>
+          <li><a href="pageEditor_ST4.html">Student 04 - Page Editor</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

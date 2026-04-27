@@ -1,0 +1,315 @@
+/* Global styles */
+
+body {
+  background-image: url("images/background.gif"); 
+  background-size: cover;        
+  background-repeat: no-repeat;   
+  background-position: center;   
+  background-attachment: fixed;   
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f9f4;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2E7D32;
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo {
+      display: flex;
+      align-items: center;
+}
+
+  .logo-img {
+      width: 40px;       
+      height: 40px;        
+      margin-right: 10px;
+      border-radius: 50%;  
+      object-fit: cover;   
+      border: 2px solid #ffffff; 
+}
+
+.navbar .menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .menu li {
+    margin: 0 15px;
+}
+
+.navbar .menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 4px;
+}
+
+.navbar .menu li a:hover,
+.navbar .menu li a.active {
+    color: #C8E6C9;
+    border-bottom: 2px solid #C8E6C9;
+}
+
+/*
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/life-on-land-logo.png" alt="Logo" class="logo-img" style="height: 40px;">
+            <h2>Life on Land</h2>
+        </div>
+        <ul class="menu">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Volunteer.html">Volunteer</a></li>
+            <li><a href="Table.html">Table</a></li>
+            <li><a href="User-Profile.html">User Profile</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+            <li><a href="Team.html">Team</a></li>
+            <li><a href="Site-Map.html">Sitemap</a></li>
+        </ul>
+    </nav>
+    */
+
+.site-footer {
+  background-color: #4CAF50;  /* Nature-friendly green */
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, .footer-links, .footer-editors {
+  flex: 1 1 250px;
+  margin: 10px;
+}
+
+.footer-about img.footer-logo {
+  width: 100px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.footer-links h4,
+.footer-editors h4, ul li a {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+
+.footer-links h4,
+.footer-editors h4 {
+  font-size: 1.5rem;
+  color: #1a472a;
+}
+
+.footer-links ul,
+.footer-editors ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-editors ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover, 
+.footer-editors ul li a:hover {
+  color: #ffd700;  /* Gold hover effect */
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+
+
+        /* HTML code for the Footer
+      <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <img src="images/life-on-land-logo.png" alt="Life on Land Logo" class="footer-logo">
+      <p>
+        Our mission is to protect forests, wildlife, and biodiversity through education, conservation, and community action, contributing to a greener, healthier planet for all.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Volunteer.html">Volunteer</a></li>
+        <li><a href="Table.html">Table</a></li>
+        <li><a href="User-Profile.html">User Profile</a></li>
+        <li><a href="Feedback.html">Feedback</a></li>
+        <li><a href="Team.html">Team</a></li>
+        <li><a href="Site-Map.html">Sitemap</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-editors">
+      <h4>Editors</h4>
+      <ul>
+        
+        <li><a href="content_page_ST1.html"> Student 01 - Page Editor</a></li> 
+        <li><a href="content_page_ST3.html"> Student 03 - Page Editor</a></li>
+        <li><a href="content_page_ST4.html"> Student 04 - Page Editor</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Life on Land. All rights reserved.</p>
+  </div>
+</footer>
+        */
+
+
+
+
+
+
+
+        /* Back to top code*/
+    .top {
+        position: fixed;
+        bottom: 5%;
+        right: 5%;
+    }
+
+    .top a {
+        padding: 10px 20px;
+        background-color: #58ac5c; /* match contents-nav green */
+        color: white;
+        text-decoration: none;
+        border-radius: 25px;
+        font-size: 13px;
+        font-weight: bold;
+        border: none;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .top a:hover {
+        background-color: #1a472a;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+        transform: translateY(-2px);
+    }
+    
+            
+          
+
+
+          /* Code for the abck to top
+  <p class="top"><a href="#top">Go top</a></p>
+          */
+
+
+
+          .contents-nav {
+      width: 200px;
+      background-color: #58ac5c;
+      padding: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .contents-nav h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #000000;
+    }
+
+    .contents-nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contents-nav ul li {
+      margin-bottom: 10px;
+    }
+
+    .contents-nav ul li a {
+      text-decoration: none;
+      color: #000000;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .contents-nav ul li a:hover {
+      color: #1a472a;
+    }
+
+    /* HTml for the content side nav bar
+    <div style="display: flex;">
+    <nav class="contents-nav">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#introduction">1. Introduction</a></li>
+        <li><a href="#causes">2. Causes</a></li>
+        <li><a href="#impacts">3. Impacts & Solutions</a></li>
+        <li><a href="#conclusion">4. Conclusion</a></li>
+      </ul>
+    </nav>
+    */
